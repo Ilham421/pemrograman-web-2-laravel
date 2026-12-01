@@ -215,3 +215,5 @@ Route::get('/perpus/katalog-api', function () {
 Route::get('/kontak', function () {
     return view('kontak');
 });
+
+// Praktikum Pemrograman Web II - Mohamad Ilham (07TPLP015)
