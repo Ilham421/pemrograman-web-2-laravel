@@ -211,3 +211,7 @@ Route::get('/client-mahasiswa', function () {
 Route::get('/perpus/katalog-api', function () {
     return view('perpus_katalog_api');
 });
+
+Route::get('/kontak', function () {
+    return view('kontak');
+});
