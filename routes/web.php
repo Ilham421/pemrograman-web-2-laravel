@@ -217,3 +217,20 @@ Route::get('/kontak', function () {
 });
 
 // Praktikum Pemrograman Web II - Mohamad Ilham (07TPLP015)
+
+Route::prefix('lab-keamanan')->group(function () {
+    Route::get('/', [\App\Http\Controllers\KeamananController::class, 'index']);
+    Route::post('/komentar', [\App\Http\Controllers\KeamananController::class, 'simpanKomentar']);
+});
+
+Route::prefix('laporan')->group(function () {
+    Route::get('/', [\App\Http\Controllers\LaporanController::class, 'index']);
+    Route::get('/pdf', [\App\Http\Controllers\LaporanController::class, 'exportPdf']);
+    Route::get('/excel', [\App\Http\Controllers\LaporanController::class, 'exportExcel']);
+});
+
+Route::prefix('perpus/laporan')->group(function () {
+    Route::get('/', [\App\Http\Controllers\PerpusLaporanController::class, 'index']);
+    Route::get('/pdf', [\App\Http\Controllers\PerpusLaporanController::class, 'exportPdf']);
+    Route::get('/excel', [\App\Http\Controllers\PerpusLaporanController::class, 'exportExcel']);
+});

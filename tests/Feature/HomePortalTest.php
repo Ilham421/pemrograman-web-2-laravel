@@ -20,12 +20,14 @@ class HomePortalTest extends TestCase
             ->assertSee('PT 15')
             ->assertSee('PT 16')
             ->assertSee('PT 18')
-            ->assertSee('SLOT KARTU PERTEMUAN 17 / 19')
+            ->assertSee('PT 19')
+            ->assertSee('SLOT KARTU PERTEMUAN 20')
             ->assertSee('Dibuat oleh Mohamad Ilham (07TPLP015)');
 
         foreach ([
             '/matakuliah',
             '/laboratorium',
+            '/lab-keamanan',
             '/login',
             '/perpus/login',
             '/client-mahasiswa',

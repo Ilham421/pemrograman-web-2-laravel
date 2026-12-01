@@ -189,6 +189,30 @@
 
         <article class="meeting">
             <div class="meeting-header">
+                <span class="meeting-number">PT 17</span>
+                <div>
+                    <h2>Membuat Laporan pada Aplikasi Web</h2>
+                    <p class="topic">Filter, cetak langsung, dan ekspor laporan PDF serta CSV.</p>
+                </div>
+            </div>
+            <div class="items">
+                <div class="resource-row">
+                    <a class="resource-link" href="{{ url('/laporan') }}">
+                        <span class="badge badge-latihan">Latihan</span>
+                        <span>Laporan Keuangan Kas Himpunan (PDF &amp; Excel)</span>
+                    </a>
+                </div>
+                <div class="resource-row">
+                    <a class="resource-link" href="{{ url('/perpus/laporan') }}">
+                        <span class="badge badge-tugas">Tugas</span>
+                        <span>Laporan Koleksi &amp; Stok Buku E-Perpustakaan</span>
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="meeting">
+            <div class="meeting-header">
                 <span class="meeting-number">PT 18</span>
                 <div>
                     <h2>Version Control (Git &amp; GitHub)</h2>
@@ -205,7 +229,31 @@
             </div>
         </article>
 
-        <!-- SLOT KARTU PERTEMUAN 17 / 19 -->
+        <article class="meeting">
+            <div class="meeting-header">
+                <span class="meeting-number">PT 19</span>
+                <div>
+                    <h2>Sistem Keamanan Aplikasi Web</h2>
+                    <p class="topic">Mitigasi XSS, parameter binding, dan pencegahan SQL Injection.</p>
+                </div>
+            </div>
+            <div class="items">
+                <div class="resource-row">
+                    <a class="resource-link" href="{{ url('/lab-keamanan') }}">
+                        <span class="badge badge-latihan">Latihan</span>
+                        <span>Laboratorium Uji Keamanan Web</span>
+                    </a>
+                </div>
+                <div class="resource-row">
+                    <a class="resource-link" href="{{ url('/lab-keamanan') }}">
+                        <span class="badge badge-tugas">Tugas</span>
+                        <span>Audit &amp; Perbaikan Keamanan Proyek</span>
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <!-- SLOT KARTU PERTEMUAN 20 -->
     </section>
 
     <footer>Dibuat oleh Mohamad Ilham (07TPLP015) • Mata Kuliah Pemrograman Web II</footer>
