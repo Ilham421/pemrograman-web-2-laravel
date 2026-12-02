@@ -1,0 +1,137 @@
+DAFTAR URL PRAKTIKUM PEMROGRAMAN WEB II
+Mahasiswa: Mohamad Ilham (07TPLP015)
+Alamat lokal: http://127.0.0.1:8000
+
+Jalankan server Laravel terlebih dahulu:
+php artisan serve
+
+======================================================================
+PERTEMUAN 13 - KONSEP MVC PADA LARAVEL
+======================================================================
+
+[LATIHAN] Katalog Mata Kuliah
+http://127.0.0.1:8000/matakuliah
+http://127.0.0.1:8000/matakuliah/IF305             -> detail mata kuliah
+http://127.0.0.1:8000/matakuliah/IF999             -> uji halaman 404
+
+[TUGAS] Direktori & Inventaris Laboratorium
+http://127.0.0.1:8000/laboratorium
+http://127.0.0.1:8000/laboratorium/status/Tersedia
+http://127.0.0.1:8000/laboratorium/status/Maintenance
+http://127.0.0.1:8000/laboratorium/detail/LAB01     -> detail laboratorium
+
+======================================================================
+PERTEMUAN 14 - AUTENTIKASI & OTORISASI WEB
+======================================================================
+
+[LATIHAN] Portal Akademik Multi-Role
+http://127.0.0.1:8000/register
+http://127.0.0.1:8000/login
+http://127.0.0.1:8000/dashboard                    -> perlu login
+http://127.0.0.1:8000/panel-admin                  -> perlu login sebagai admin
+http://127.0.0.1:8000/krs-mahasiswa                -> perlu login sebagai mahasiswa
+
+[TUGAS] Login & Hak Akses E-Perpustakaan
+http://127.0.0.1:8000/perpus/register
+http://127.0.0.1:8000/perpus/login
+http://127.0.0.1:8000/perpus/dashboard             -> perlu login
+http://127.0.0.1:8000/perpus/kelola-buku           -> perlu login sebagai pustakawan
+http://127.0.0.1:8000/perpus/pinjam-buku           -> perlu login sebagai anggota
+
+======================================================================
+PERTEMUAN 15 - RESTFUL API PADA APLIKASI WEB
+======================================================================
+
+[LATIHAN] REST API Mahasiswa & Portal Konsumen
+http://127.0.0.1:8000/client-mahasiswa             -> portal web konsumen API
+http://127.0.0.1:8000/api/mahasiswa                -> GET daftar mahasiswa
+http://127.0.0.1:8000/api/mahasiswa                -> POST tambah mahasiswa (JSON)
+http://127.0.0.1:8000/api/mahasiswa/{id}            -> GET detail, PUT/PATCH ubah,
+                                                       DELETE mahasiswa
+
+[TUGAS] REST API Katalog Buku E-Perpustakaan
+http://127.0.0.1:8000/perpus/katalog-api           -> portal web konsumen API
+http://127.0.0.1:8000/api/buku                     -> GET daftar buku
+http://127.0.0.1:8000/api/buku                     -> POST tambah buku (JSON)
+http://127.0.0.1:8000/api/buku/{id}                 -> GET detail, PUT/PATCH ubah,
+                                                       DELETE buku
+
+Contoh endpoint detail setelah data tersedia:
+http://127.0.0.1:8000/api/mahasiswa/1
+http://127.0.0.1:8000/api/buku/1
+
+======================================================================
+PERTEMUAN 16 - PENGUJIAN & DEBUGGING WEB
+======================================================================
+
+[LATIHAN] Kalkulator IP Mahasiswa
+http://127.0.0.1:8000/uji-nilai
+http://127.0.0.1:8000/uji-nilai/hitung/2410114001   -> data mahasiswa valid
+http://127.0.0.1:8000/uji-nilai/hitung/2410114003   -> mahasiswa belum memiliki SKS
+http://127.0.0.1:8000/uji-nilai/hitung/9999999999   -> uji respons 404
+http://127.0.0.1:8000/uji-nilai/hitung/2410114001?debug=1
+
+[TUGAS] Peminjaman & Stok Buku E-Perpustakaan
+http://127.0.0.1:8000/perpus/katalog
+http://127.0.0.1:8000/perpus/katalog/BK-001        -> detail buku tersedia
+http://127.0.0.1:8000/perpus/katalog/BK-003        -> uji buku stok habis
+http://127.0.0.1:8000/perpus/katalog/BK-999        -> uji respons 404
+POST http://127.0.0.1:8000/perpus/pinjam/BK-001    -> simulasi peminjaman
+POST http://127.0.0.1:8000/perpus/pinjam/BK-003    -> simulasi buku stok habis
+
+======================================================================
+PERTEMUAN 17 - LAPORAN, PDF, CSV, FILTER & CETAK
+======================================================================
+
+[LATIHAN] Laporan Keuangan Kas Himpunan Mahasiswa
+http://127.0.0.1:8000/laporan
+http://127.0.0.1:8000/laporan?kategori=Semua
+http://127.0.0.1:8000/laporan?kategori=Pemasukan
+http://127.0.0.1:8000/laporan?kategori=Pengeluaran
+http://127.0.0.1:8000/laporan/pdf?kategori=Semua&mode=stream
+http://127.0.0.1:8000/laporan/pdf?kategori=Semua&mode=download
+http://127.0.0.1:8000/laporan/excel?kategori=Semua
+
+[TUGAS] Laporan Koleksi & Stok Buku E-Perpustakaan
+http://127.0.0.1:8000/perpus/laporan
+http://127.0.0.1:8000/perpus/laporan?status=Semua
+http://127.0.0.1:8000/perpus/laporan?status=Tersedia
+http://127.0.0.1:8000/perpus/laporan?status=Habis
+http://127.0.0.1:8000/perpus/laporan/pdf?status=Semua&mode=stream
+http://127.0.0.1:8000/perpus/laporan/pdf?status=Semua&mode=download
+http://127.0.0.1:8000/perpus/laporan/excel?status=Semua
+
+Tombol Cetak Langsung tersedia pada halaman laporan dan membuka dialog
+cetak browser.
+
+======================================================================
+PERTEMUAN 18 - VERSION CONTROL (GIT & GITHUB)
+======================================================================
+
+[PRAKTIK] Halaman Kontak Kampus (Git Branching)
+http://127.0.0.1:8000/kontak
+
+Route kontak klinik yang juga tersedia:
+http://127.0.0.1:8000/klinik/kontak
+
+======================================================================
+PERTEMUAN 19 - KEAMANAN WEB: XSS & SQL INJECTION
+======================================================================
+
+[LATIHAN] Laboratorium Uji Keamanan Web
+http://127.0.0.1:8000/lab-keamanan
+http://127.0.0.1:8000/lab-keamanan?q=Rizky&sort=nama
+http://127.0.0.1:8000/lab-keamanan?q=AGT-001&sort=kode_anggota
+http://127.0.0.1:8000/lab-keamanan?q=%27%20OR%20%271%27%3D%271
+http://127.0.0.1:8000/lab-keamanan?q=%27%20UNION%20SELECT%201%2C2%2C3%20--
+
+Form komentar mengirim request:
+POST http://127.0.0.1:8000/lab-keamanan/komentar
+Field: pengirim, isi_komentar, dan token CSRF dari form halaman.
+Contoh teks uji XSS lokal: <script>alert('XSS')</script>
+
+======================================================================
+PORTAL UTAMA
+======================================================================
+
+http://127.0.0.1:8000/
